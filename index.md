@@ -4,7 +4,7 @@ title: Privacy Policy — Read Books Aloud
 
 # Privacy Policy
 
-**Read Books Aloud** ("the app") · Effective October 6, 2026
+**Read Books Aloud** ("the app") · Effective December 26, 2026
 
 The app makes bedtime stories for children, written, illustrated, and read
 aloud with the help of AI. It is made for parents: a parent creates the
@@ -69,7 +69,7 @@ do their part, under their own privacy terms:
 
 | Service | What it receives | Why |
 |---|---|---|
-| **Replicate** (replicate.com), which runs AI models including **Anthropic's Claude**, **OpenAI's GPT**, and **Black Forest Labs' FLUX** | Story requests (including a child's first name, age, interests, and what they're working on), story text, photos you add, chat text, and text to be read aloud | Writing and revising stories, checking Bible stories against scripture, describing photos, drawing illustrations, chat replies, and narration |
+| **Replicate** (replicate.com), which runs AI models including **Google's Gemini**, **OpenAI's GPT**, and **Black Forest Labs' FLUX** | Story requests (including a child's first name, age, interests, and what they're working on), story text, photos you add, chat text, and text to be read aloud | Writing and revising stories, checking Bible stories against scripture, describing photos, drawing illustrations, chat replies, and narration |
 | **Inworld AI** (inworld.ai) | Recordings for family voices; story and page text to be read in those voices | Creating family voices and reading aloud in them |
 | **Apple** | Speech for story chats, when it can't be turned into text on the iPhone; App Attest checks | Speech-to-text; confirming requests come from the genuine app |
 | **Tailscale** (tailscale.com) | Encrypted connections between the app and our server | Network routing; it cannot read the content |
@@ -112,6 +112,11 @@ secure, but we work to protect your information.
 
 If this policy changes, we'll update the date above. If the change affects what
 is shared with outside AI services, the app will ask for your agreement again.
+
+**December 26, 2026:** Stories, photo descriptions, and chat replies are now
+made with Google's Gemini and OpenAI's GPT. Anthropic's Claude is no longer
+used, because Replicate stopped offering it. What is sent has not changed. The
+next app update will ask for your agreement to this change.
 
 ## Contact
 
